@@ -1,0 +1,932 @@
+{
+  "generatedAt": "2026-12-05T22:18:23.168Z",
+  "mode": "full",
+  "params": {
+    "bgSigma": 160,
+    "thresholdMode": "absolute",
+    "threshold": 0.003,
+    "polarity": "both",
+    "minArea": 32,
+    "maxArea": 0,
+    "maxLength": 0,
+    "morphRadius": 0,
+    "adaptiveK": 0
+  },
+  "summary": {
+    "totalTruth": 620,
+    "totalMiss": 0,
+    "missRate": 0,
+    "totalFp": 1775,
+    "maxDetectMs4k": 752.4016999999985,
+    "meetsMissTarget": true,
+    "meetsTimeTarget": true,
+    "backend": "cpu"
+  },
+  "sweep": [
+    {
+      "threshold": 0.0018,
+      "missRate": 0,
+      "fpTotal": 13673,
+      "tp": 620,
+      "fn": 0
+    },
+    {
+      "threshold": 0.0022,
+      "missRate": 0,
+      "fpTotal": 49103,
+      "tp": 620,
+      "fn": 0
+    },
+    {
+      "threshold": 0.0026,
+      "missRate": 0,
+      "fpTotal": 2558,
+      "tp": 620,
+      "fn": 0
+    },
+    {
+      "threshold": 0.003,
+      "missRate": 0,
+      "fpTotal": 1775,
+      "tp": 620,
+      "fn": 0
+    },
+    {
+      "threshold": 0.0035,
+      "missRate": 0,
+      "fpTotal": 8692,
+      "tp": 620,
+      "fn": 0
+    },
+    {
+      "threshold": 0.004,
+      "missRate": 0.004838709677419355,
+      "fpTotal": 2339,
+      "tp": 617,
+      "fn": 3
+    },
+    {
+      "threshold": 0.005,
+      "missRate": 0.01129032258064516,
+      "fpTotal": 2921,
+      "tp": 613,
+      "fn": 7
+    },
+    {
+      "threshold": 0.006,
+      "missRate": 0.020967741935483872,
+      "fpTotal": 50,
+      "tp": 607,
+      "fn": 13
+    },
+    {
+      "threshold": 0.008,
+      "missRate": 0.06935483870967742,
+      "fpTotal": 3,
+      "tp": 577,
+      "fn": 43
+    }
+  ],
+  "records": [
+    {
+      "trialId": "trial-0-32",
+      "name": "4K 条状 RGB · 灰阶 32",
+      "gray": 32,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 39,
+      "missRate": 0,
+      "fpPerImage": 39,
+      "byType": {
+        "point": {
+          "n": 8,
+          "missed": 0
+        },
+        "line": {
+          "n": 11,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 421.8706000000002,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-1-64",
+      "name": "4K 条状 RGB · 灰阶 64",
+      "gray": 64,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 68,
+      "missRate": 0,
+      "fpPerImage": 68,
+      "byType": {
+        "point": {
+          "n": 8,
+          "missed": 0
+        },
+        "line": {
+          "n": 11,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 392.22579999999834,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-2-128",
+      "name": "4K 条状 RGB · 灰阶 128",
+      "gray": 128,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 20,
+      "missRate": 0,
+      "fpPerImage": 20,
+      "byType": {
+        "point": {
+          "n": 8,
+          "missed": 0
+        },
+        "line": {
+          "n": 11,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 385.3783000000003,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-3-192",
+      "name": "4K 条状 RGB · 灰阶 192",
+      "gray": 192,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 26,
+      "missRate": 0,
+      "fpPerImage": 26,
+      "byType": {
+        "point": {
+          "n": 8,
+          "missed": 0
+        },
+        "line": {
+          "n": 11,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 465.03449999999793,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-4-255",
+      "name": "4K 条状 RGB · 灰阶 255",
+      "gray": 255,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 35,
+      "missRate": 0,
+      "fpPerImage": 35,
+      "byType": {
+        "point": {
+          "n": 8,
+          "missed": 0
+        },
+        "line": {
+          "n": 11,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 752.4016999999985,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-5-32",
+      "name": "4K 条状 RGB · 灰阶 32 · 组B",
+      "gray": 32,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 43,
+      "missRate": 0,
+      "fpPerImage": 43,
+      "byType": {
+        "point": {
+          "n": 12,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 382.14280000000144,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-6-64",
+      "name": "4K 条状 RGB · 灰阶 64 · 组B",
+      "gray": 64,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 55,
+      "missRate": 0,
+      "fpPerImage": 55,
+      "byType": {
+        "point": {
+          "n": 12,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 416.56870000000345,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-7-128",
+      "name": "4K 条状 RGB · 灰阶 128 · 组B",
+      "gray": 128,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 2,
+      "missRate": 0,
+      "fpPerImage": 2,
+      "byType": {
+        "point": {
+          "n": 12,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 384.15350000000035,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-8-192",
+      "name": "4K 条状 RGB · 灰阶 192 · 组B",
+      "gray": 192,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 0,
+      "missRate": 0,
+      "fpPerImage": 0,
+      "byType": {
+        "point": {
+          "n": 12,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 534.7350000000006,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-9-255",
+      "name": "4K 条状 RGB · 灰阶 255 · 组B",
+      "gray": 255,
+      "is4k": true,
+      "nTruth": 26,
+      "tp": 26,
+      "fn": 0,
+      "fp": 0,
+      "missRate": 0,
+      "fpPerImage": 0,
+      "byType": {
+        "point": {
+          "n": 12,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 727.9071999999942,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-10-32",
+      "name": "FHD 钻石(Pentile) · 灰阶 32",
+      "gray": 32,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 31,
+      "missRate": 0,
+      "fpPerImage": 31,
+      "byType": {
+        "point": {
+          "n": 2,
+          "missed": 0
+        },
+        "line": {
+          "n": 7,
+          "missed": 0
+        },
+        "block": {
+          "n": 9,
+          "missed": 0
+        }
+      },
+      "timingMs": 189.87980000000243,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-11-64",
+      "name": "FHD 钻石(Pentile) · 灰阶 64",
+      "gray": 64,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 80,
+      "missRate": 0,
+      "fpPerImage": 80,
+      "byType": {
+        "point": {
+          "n": 2,
+          "missed": 0
+        },
+        "line": {
+          "n": 7,
+          "missed": 0
+        },
+        "block": {
+          "n": 9,
+          "missed": 0
+        }
+      },
+      "timingMs": 203.60949999999866,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-12-128",
+      "name": "FHD 钻石(Pentile) · 灰阶 128",
+      "gray": 128,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 120,
+      "missRate": 0,
+      "fpPerImage": 120,
+      "byType": {
+        "point": {
+          "n": 2,
+          "missed": 0
+        },
+        "line": {
+          "n": 7,
+          "missed": 0
+        },
+        "block": {
+          "n": 9,
+          "missed": 0
+        }
+      },
+      "timingMs": 298.1910000000207,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-13-192",
+      "name": "FHD 钻石(Pentile) · 灰阶 192",
+      "gray": 192,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 557,
+      "missRate": 0,
+      "fpPerImage": 557,
+      "byType": {
+        "point": {
+          "n": 2,
+          "missed": 0
+        },
+        "line": {
+          "n": 7,
+          "missed": 0
+        },
+        "block": {
+          "n": 9,
+          "missed": 0
+        }
+      },
+      "timingMs": 264.09599999999045,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-14-255",
+      "name": "FHD 钻石(Pentile) · 灰阶 255",
+      "gray": 255,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 1,
+      "missRate": 0,
+      "fpPerImage": 1,
+      "byType": {
+        "point": {
+          "n": 2,
+          "missed": 0
+        },
+        "line": {
+          "n": 7,
+          "missed": 0
+        },
+        "block": {
+          "n": 9,
+          "missed": 0
+        }
+      },
+      "timingMs": 314.66160000000673,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-15-32",
+      "name": "FHD 钻石(Pentile) · 灰阶 32 · 组B",
+      "gray": 32,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 41,
+      "missRate": 0,
+      "fpPerImage": 41,
+      "byType": {
+        "point": {
+          "n": 4,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 164.14890000000014,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-16-64",
+      "name": "FHD 钻石(Pentile) · 灰阶 64 · 组B",
+      "gray": 64,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 67,
+      "missRate": 0,
+      "fpPerImage": 67,
+      "byType": {
+        "point": {
+          "n": 4,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 156.1889999999985,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-17-128",
+      "name": "FHD 钻石(Pentile) · 灰阶 128 · 组B",
+      "gray": 128,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 69,
+      "missRate": 0,
+      "fpPerImage": 69,
+      "byType": {
+        "point": {
+          "n": 4,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 275.7395000000106,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-18-192",
+      "name": "FHD 钻石(Pentile) · 灰阶 192 · 组B",
+      "gray": 192,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 254,
+      "missRate": 0,
+      "fpPerImage": 254,
+      "byType": {
+        "point": {
+          "n": 4,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 282.96010000001115,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-19-255",
+      "name": "FHD 钻石(Pentile) · 灰阶 255 · 组B",
+      "gray": 255,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 1,
+      "missRate": 0,
+      "fpPerImage": 1,
+      "byType": {
+        "point": {
+          "n": 4,
+          "missed": 0
+        },
+        "line": {
+          "n": 8,
+          "missed": 0
+        },
+        "block": {
+          "n": 6,
+          "missed": 0
+        }
+      },
+      "timingMs": 322.7416999999841,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-20-32",
+      "name": "2K 条状 RGB · 灰阶 32",
+      "gray": 32,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 22,
+      "missRate": 0,
+      "fpPerImage": 22,
+      "byType": {
+        "point": {
+          "n": 6,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 132.4896000000008,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-21-64",
+      "name": "2K 条状 RGB · 灰阶 64",
+      "gray": 64,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 3,
+      "missRate": 0,
+      "fpPerImage": 3,
+      "byType": {
+        "point": {
+          "n": 6,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 102.2447000000102,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-22-128",
+      "name": "2K 条状 RGB · 灰阶 128",
+      "gray": 128,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 0,
+      "missRate": 0,
+      "fpPerImage": 0,
+      "byType": {
+        "point": {
+          "n": 6,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 103.38139999998384,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-23-192",
+      "name": "2K 条状 RGB · 灰阶 192",
+      "gray": 192,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 0,
+      "missRate": 0,
+      "fpPerImage": 0,
+      "byType": {
+        "point": {
+          "n": 6,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 143.039300000004,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-24-255",
+      "name": "2K 条状 RGB · 灰阶 255",
+      "gray": 255,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 0,
+      "missRate": 0,
+      "fpPerImage": 0,
+      "byType": {
+        "point": {
+          "n": 6,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 7,
+          "missed": 0
+        }
+      },
+      "timingMs": 235.95320000000356,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-25-32",
+      "name": "2K 条状 RGB · 灰阶 32 · 组B",
+      "gray": 32,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 88,
+      "missRate": 0,
+      "fpPerImage": 88,
+      "byType": {
+        "point": {
+          "n": 5,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 8,
+          "missed": 0
+        }
+      },
+      "timingMs": 125.52219999999215,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-26-64",
+      "name": "2K 条状 RGB · 灰阶 64 · 组B",
+      "gray": 64,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 18,
+      "missRate": 0,
+      "fpPerImage": 18,
+      "byType": {
+        "point": {
+          "n": 5,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 8,
+          "missed": 0
+        }
+      },
+      "timingMs": 118.01800000001094,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-27-128",
+      "name": "2K 条状 RGB · 灰阶 128 · 组B",
+      "gray": 128,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 49,
+      "missRate": 0,
+      "fpPerImage": 49,
+      "byType": {
+        "point": {
+          "n": 5,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 8,
+          "missed": 0
+        }
+      },
+      "timingMs": 137.1987999999983,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-28-192",
+      "name": "2K 条状 RGB · 灰阶 192 · 组B",
+      "gray": 192,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 45,
+      "missRate": 0,
+      "fpPerImage": 45,
+      "byType": {
+        "point": {
+          "n": 5,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 8,
+          "missed": 0
+        }
+      },
+      "timingMs": 147.5974000000133,
+      "backend": "cpu"
+    },
+    {
+      "trialId": "trial-29-255",
+      "name": "2K 条状 RGB · 灰阶 255 · 组B",
+      "gray": 255,
+      "is4k": false,
+      "nTruth": 18,
+      "tp": 18,
+      "fn": 0,
+      "fp": 41,
+      "missRate": 0,
+      "fpPerImage": 41,
+      "byType": {
+        "point": {
+          "n": 5,
+          "missed": 0
+        },
+        "line": {
+          "n": 5,
+          "missed": 0
+        },
+        "block": {
+          "n": 8,
+          "missed": 0
+        }
+      },
+      "timingMs": 217.84970000000612,
+      "backend": "cpu"
+    }
+  ]
+}

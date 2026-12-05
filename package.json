@@ -1,0 +1,21 @@
+{
+  "name": "oled-mura-sim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "浏览器内 OLED Mura 检测仿真系统 (TypeScript + WebGPU/WGSL + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5199",
+    "eval": "rolldown src/eval/bench.ts --platform node --format esm --file node_modules/.cache/mura-bench.mjs && node node_modules/.cache/mura-bench.mjs",
+    "eval:quick": "rolldown src/eval/bench.ts --platform node --format esm --file node_modules/.cache/mura-bench.mjs && node node_modules/.cache/mura-bench.mjs quick",
+    "gpu-smoke": "node scripts/gpu-smoke.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.74",
+    "puppeteer-core": "^26.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.1"
+  }
+}

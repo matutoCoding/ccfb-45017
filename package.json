@@ -1,0 +1,23 @@
+{
+  "name": "oled-mura-sim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-based OLED Mura detection simulation with TypeScript + WebGPU/WGSL and IndexedDB",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate.ts",
+    "gpu:check": "tsx scripts/gpu-check.ts",
+    "gpu:gate": "tsx scripts/gpu-gate.ts"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.74",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.2",
+    "vite": "^8.4.1",
+    "webgpu": "^0.6.2"
+  }
+}
